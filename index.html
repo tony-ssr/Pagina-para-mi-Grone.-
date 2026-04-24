@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Una página de agradecimiento y homenaje a Cristian 'Grone', persona fundamental en mi crecimiento personal a través de CELIDER." />
+  <title>Para Grone, con todo mi corazón ✨</title>
+
+  <!-- Google Fonts: Cinzel para títulos, Cormorant Garamond para cuerpo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=MedievalSharp&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- ===== CANVAS DE ESTRELLAS (fondo animado) ===== -->
+  <canvas id="starsCanvas" aria-hidden="true"></canvas>
+
+  <!-- ===== EFECTO DE VARITA MÁGICA (sigue al cursor) ===== -->
+  <div id="magicWand" aria-hidden="true"></div>
+  <div id="sparkleContainer" aria-hidden="true"></div>
+
+  <!-- ===== VELAS FLOTANTES ===== -->
+  <div class="candles-container" aria-hidden="true">
+    <div class="candle" style="--delay:0s; --x:5%">
+      <div class="candle-flame"></div>
+    </div>
+    <div class="candle" style="--delay:1.2s; --x:12%">
+      <div class="candle-flame"></div>
+    </div>
+    <div class="candle" style="--delay:0.5s; --x:22%">
+      <div class="candle-flame"></div>
+    </div>
+    <div class="candle" style="--delay:2s; --x:78%">
+      <div class="candle-flame"></div>
+    </div>
+    <div class="candle" style="--delay:0.8s; --x:88%">
+      <div class="candle-flame"></div>
+    </div>
+    <div class="candle" style="--delay:1.6s; --x:95%">
+      <div class="candle-flame"></div>
+    </div>
+  </div>
+
+  <!-- ===== HEADER / HERO ===== -->
+  <header class="hero" id="inicio">
+    <div class="hero-content fade-in">
+      <p class="hero-subtitle">✦ Un homenaje mágico ✦</p>
+      <h1 class="hero-title">Para Grone,<br /><span class="gold-text">con todo mi corazón</span></h1>
+      <div class="divider-magic">
+        <span class="divider-line"></span>
+        <span class="divider-star">⚡</span>
+        <span class="divider-line"></span>
+      </div>
+      <p class="hero-intro">
+        Hay personas que llegan a tu vida y la transforman sin que te des cuenta.<br />
+        <em>Cristian — "Grone"</em> — es una de esas personas.
+      </p>
+      <a href="#quien-es-grone" class="cta-button" id="btn-descubrir">
+        <span>Descubrir el homenaje</span>
+        <span class="btn-glow"></span>
+      </a>
+    </div>
+    <div class="hero-seal fade-in-delay">
+      <img src="assets/images/wax_seal.png" alt="Sello mágico con la inicial G" class="wax-seal" />
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== SECCIÓN: QUIÉN ES GRONE ===== -->
+    <section class="section scroll-reveal" id="quien-es-grone">
+      <div class="section-inner">
+        <div class="section-badge">📜 Introducción</div>
+        <h2 class="section-title">¿Quién es Grone?</h2>
+        <div class="portrait-card">
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <div class="portrait-icon">🧙</div>
+              <div class="portrait-glow"></div>
+            </div>
+          </div>
+          <div class="portrait-text">
+            <p>
+              Cristian, a quien llamamos cariñosamente <strong class="gold-text">"Grone"</strong>, ha sido
+              mucho más que un compañero. Ha sido un <em>espejo</em>, un <em>guía</em>, y un
+              <em>acompañante</em> en el camino más importante: el de conocerse a uno mismo.
+            </p>
+            <p>
+              Su presencia en todo lo relacionado con <strong>CELIDER</strong> ha sido clave.
+              Sus palabras, sus acciones, su forma de ver la vida... han encendido luces
+              donde antes había sombras.
+            </p>
+            <p>
+              Esta página es mi forma de decirte, <strong class="gold-text">Grone</strong>:
+              <em>gracias por todo lo que eres y lo que has sido para mí.</em>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN: ENSEÑANZAS ===== -->
+    <section class="section section-dark scroll-reveal" id="enseñanzas">
+      <div class="section-inner">
+        <div class="section-badge">✨ Conocimiento mágico</div>
+        <h2 class="section-title">Enseñanzas que me llevo</h2>
+        <p class="section-desc">Cada carta guarda una lección que cambió algo en mí. Pasa el mouse o toca para
+          revelarlas.</p>
+
+        <div class="cards-grid" id="teachingCards">
+
+          <!-- Tarjeta 1 -->
+          <article class="teaching-card" id="card-1" tabindex="0" aria-label="Enseñanza 1">
+            <div class="card-front">
+              <div class="card-rune">ᚠ</div>
+              <h3>El poder del silencio</h3>
+              <p class="card-hint">✦ Toca para revelar ✦</p>
+            </div>
+            <div class="card-back">
+              <p>"No todo necesita una respuesta inmediata. A veces, el silencio dice más que mil palabras, y es en la
+                pausa donde nace la sabiduría."</p>
+              <span class="card-seal">⚡</span>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="teaching-card" id="card-2" tabindex="0" aria-label="Enseñanza 2">
+            <div class="card-front">
+              <div class="card-rune">ᚢ</div>
+              <h3>Conocerse a uno mismo</h3>
+              <p class="card-hint">✦ Toca para revelar ✦</p>
+            </div>
+            <div class="card-back">
+              <p>"El camino más valiente no es hacia afuera, sino hacia adentro. Conocerte te libera de lo que no eres."
+              </p>
+              <span class="card-seal">✨</span>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="teaching-card" id="card-3" tabindex="0" aria-label="Enseñanza 3">
+            <div class="card-front">
+              <div class="card-rune">ᚦ</div>
+              <h3>Soltar lo que no sirve</h3>
+              <p class="card-hint">✦ Toca para revelar ✦</p>
+            </div>
+            <div class="card-back">
+              <p>"Dejar ir no es rendirse. Es elegir conscientemente qué quieres que ocupe espacio en tu vida y qué
+                merece transformarse."</p>
+              <span class="card-seal">🌟</span>
+            </div>
+          </article>
+
+          <!-- Tarjeta 4 -->
+          <article class="teaching-card" id="card-4" tabindex="0" aria-label="Enseñanza 4">
+            <div class="card-front">
+              <div class="card-rune">ᚨ</div>
+              <h3>El reflejo de los demás</h3>
+              <p class="card-hint">✦ Toca para revelar ✦</p>
+            </div>
+            <div class="card-back">
+              <p>"Las personas a tu alrededor son espejos. Lo que te irrita en otros, lo que admiras... todo habla de
+                ti."</p>
+              <span class="card-seal">🔮</span>
+            </div>
+          </article>
+
+          <!-- Tarjeta 5 -->
+          <article class="teaching-card" id="card-5" tabindex="0" aria-label="Enseñanza 5">
+            <div class="card-front">
+              <div class="card-rune">ᚱ</div>
+              <h3>Acompañar sin cargar</h3>
+              <p class="card-hint">✦ Toca para revelar ✦</p>
+            </div>
+            <div class="card-back">
+              <p>"Puedes estar presente para alguien sin tomar su peso. La presencia amorosa no significa sacrificio."
+              </p>
+              <span class="card-seal">💛</span>
+            </div>
+          </article>
+
+          <!-- Tarjeta 6 -->
+          <article class="teaching-card" id="card-6" tabindex="0" aria-label="Enseñanza 6">
+            <div class="card-front">
+              <div class="card-rune">ᚲ</div>
+              <h3>La autenticidad como magia</h3>
+              <p class="card-hint">✦ Toca para revelar ✦</p>
+            </div>
+            <div class="card-back">
+              <p>"Ser genuinamente tú mismo en un mundo que pide máscaras es el acto más revolucionario y mágico que
+                existe."</p>
+              <span class="card-seal">⭐</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN: ANTES Y DESPUÉS ===== -->
+    <section class="section scroll-reveal" id="antes-despues">
+      <div class="section-inner">
+        <div class="section-badge">🔄 Transformación</div>
+        <h2 class="section-title">Antes y Después</h2>
+        <p class="section-desc">Lo que cambió gracias a Grone y a CELIDER.</p>
+
+        <div class="timeline">
+
+          <div class="timeline-item" id="tl-1">
+            <div class="timeline-before">
+              <span class="tl-label">Antes</span>
+              <p>Cargaba con patrones que no reconocía como míos, repitiendo ciclos sin entender por qué.</p>
+            </div>
+            <div class="timeline-arrow">⟶</div>
+            <div class="timeline-after">
+              <span class="tl-label gold">Después</span>
+              <p>Ahora identifico esos patrones, los nombro y tengo la capacidad de elegir consciente.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="tl-2">
+            <div class="timeline-before">
+              <span class="tl-label">Antes</span>
+              <p>Evitaba el silencio; el ruido externo me servía para no escucharme a mí mismo.</p>
+            </div>
+            <div class="timeline-arrow">⟶</div>
+            <div class="timeline-after">
+              <span class="tl-label gold">Después</span>
+              <p>El silencio ya no me da miedo. Es donde encuentro mis propias respuestas.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="tl-3">
+            <div class="timeline-before">
+              <span class="tl-label">Antes</span>
+              <p>Buscaba validación constantemente; mi valor dependía de la mirada de los demás.</p>
+            </div>
+            <div class="timeline-arrow">⟶</div>
+            <div class="timeline-after">
+              <span class="tl-label gold">Después</span>
+              <p>He aprendido que mi valor no está en el exterior. Lo cultivo desde adentro.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="tl-4">
+            <div class="timeline-before">
+              <span class="tl-label">Antes</span>
+              <p>Me costaba dejar ir situaciones y personas que ya no me aportaban.</p>
+            </div>
+            <div class="timeline-arrow">⟶</div>
+            <div class="timeline-after">
+              <span class="tl-label gold">Después</span>
+              <p>Soltar ya no se siente como perder; se siente como hacer espacio para lo que sí me pertenece.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN: JUEGO ===== -->
+    <section class="section section-dark scroll-reveal" id="juego">
+      <div class="section-inner">
+        <div class="section-badge">🎮 Hechizo interactivo</div>
+        <h2 class="section-title">Adivina la Enseñanza</h2>
+        <p class="section-desc"> ¿Cuanto de lo que me enseño Grone sabe Grone? Escoge la enseñanza correcta para cada
+          situación Grone, literalmente es un pongamoslo a prueba Jdsahdkjahkj.</p>
+
+        <div class="game-container" id="gameContainer">
+          <div class="game-score-display">
+            <span class="score-label">Puntos de sabiduría:</span>
+            <span id="scoreDisplay" class="score-value">0</span>
+            <span class="score-max">/ 5</span>
+          </div>
+          <div class="game-question-area" id="questionArea">
+            <!-- Cargado por JS -->
+          </div>
+          <div class="game-options" id="optionsArea">
+            <!-- Cargado por JS -->
+          </div>
+          <div class="game-feedback" id="gameFeedback" aria-live="polite"></div>
+          <div class="game-controls">
+            <button id="nextQuestion" class="magic-button" style="display:none;">Siguiente pregunta ✦</button>
+            <button id="restartGame" class="magic-button secondary" style="display:none;">Jugar de nuevo 🔮</button>
+          </div>
+          <div class="game-result" id="gameResult" style="display:none;"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN: MENSAJE FINAL ===== -->
+    <section class="section scroll-reveal" id="mensaje-final">
+      <div class="section-inner narrow">
+        <div class="section-badge">💛 Desde el corazón</div>
+        <h2 class="section-title">Gracias, Grone</h2>
+
+        <div class="letter-card">
+          <div class="letter-header">
+            <span class="letter-deco">✦ ✦ ✦</span>
+          </div>
+          <div class="letter-body">
+            <p>Querido Grone,</p>
+            <p>
+              No hay palabras suficientes para describir lo que tu presencia ha significado en mi vida.
+              Llegaste en un momento en que yo no sabía bien quién era, y con tu forma de ser
+              sin imposiciones, solo con presencia y verdad me ayudaste a empezar a descubrirlo.
+            </p>
+            <p>
+              A través de CELIDER, y de todo lo que compartimos, aprendí que el crecimiento real no es lineal,
+              que soltar no es debilidad, y que mirarse al espejo sin miedo es el primer acto de valentía.
+            </p>
+            <p>
+              Gracias por ser ese espejo, ese acompañante, ese guía.
+              Gracias por no darme las respuestas, sino por ayudarme a encontrarlas.
+            </p>
+            <p>
+              <em>Espero que este pequeño detalle que perdurara por siempre te guste mucho mi Grone.</em>
+            </p>
+          </div>
+          <div class="letter-footer">
+            <p class="letter-signature">Con gratitud infinita,</p>
+            <p class="letter-name">Siempre agradecido Antony Salcedo ✨</p>
+          </div>
+        </div>
+
+        <!-- Sello final -->
+        <div class="final-seal">
+          <img src="assets/images/wax_seal.png" alt="Sello de gratitud" class="final-seal-img" />
+          <p class="final-seal-text">Siempre agradecido, TONY. 🐝</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-deco">⚡ ✨ ⚡</p>
+      <p class="footer-text">Creado con amor y magia · Para Grone, de Antony Salcedo con el corazón</p>
+      <p class="footer-year">2026</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
